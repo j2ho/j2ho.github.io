@@ -1,7 +1,7 @@
 source:      .
 destination: ./_site
 includes:    ./_includes
-baseurl: /j2ho.github.io
+baseurl: /~j2ho
 
 collections:
   projects:
