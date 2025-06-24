@@ -6,9 +6,8 @@ papers:
     paper_pdf: "/assets/publications/2023_hproteome_bsite/paper.pdf"
     selected: y
 
-  - title: "Supernotes: Driving Consensus in Crowd-Sourced Fact-Checking"
-    authors: "Soham De, Michiel A. Bakker, Jay Baxter, <b>Martin Saveski</b>"
-    venue: "WWW'25: The Web Conference. 2025."
-    paper_pdf: "/assets/publications/2024_supernotes/paper.pdf"
-    code: "https://github.com/saveski-lab/supernotes"
+  - title: "Deep learning molecular interaction motifs from Receptor structure alone "
+    authors: "Seeun Kim, Simaek Oh, Hyeonuk Woo, <b>Jiho Sim</b>, Chaok Seok, Hahnbeom Park"
+    venue: "biorxiv. 2025."
+    paper_pdf: "/assets/publications/2025_motifnet/paper.pdf"
     selected: y
