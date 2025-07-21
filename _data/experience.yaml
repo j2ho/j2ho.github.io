@@ -1,15 +1,21 @@
 experiences:
 
 - place: "Seoul National University"
-  time: "Sep 2020 - now"
+  time: "Feb 2021 - now"
   title: "Ph.D. Student"
+  subtitle: "Lab of Computational Biology and Biomolecular Engineering </br> Department of Chemistry </br> advisor: Prof. Chaok Seok"
+  category: "school"
+
+- place: "Seoul National University"
+  time: "Sep 2020 - Feb 2021"
+  title: "Undergraduate (Research Intern)"
   subtitle: "Lab of Computational Biology and Biomolecular Engineering </br> Department of Chemistry </br> advisor: Prof. Chaok Seok"
   category: "school"
 
 - place: "Seoul National University"
   time: "Feb 2019 – Aug 2019"
   title: "Undergraduate (Research Intern)"
-  subtitle: "Structural Biochemistry Lab </br> advisor: Prof. Hyung Ho Lee"
+  subtitle: "Structural Biochemistry Lab </br> Department of Chemistry </br> advisor: Prof. Hyung Ho Lee"
   category: "school"
 
 - place: "Seoul National University"
