@@ -11,3 +11,9 @@ papers:
     venue: "biorxiv. 2025."
     paper_pdf: "/assets/publications/2025_motifnet/paper.pdf"
     selected: y
+
+  - title: "ECPAS/Ecm29-mediated 26S proteasome disassembly is an adaptive response to glucose starvation"
+    authors: "Won Hoon Choi, Yejin Yun, Insuk Byun, Sumin Kim, Seho Lee, <b>Jiho Sim</b>, Shahar Levi, Seo Hyeong Park, Jeongmoo Jun, Oded Kleifeld, Kwang Pyo Kim, Dohyun Han, Tomoki Chiba, Chaok Seok, Yong Tae Kwon, Michael H Glickman, Min Jae Lee"
+    venue: "Cell Reports. 2023."
+    paper_pdf: "/assets/publications/2023_ecpas/paper.pdf"
+    selected: n
