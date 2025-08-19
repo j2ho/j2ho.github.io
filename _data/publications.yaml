@@ -8,7 +8,7 @@ papers:
 
   - title: "Deep learning molecular interaction motifs from Receptor structure alone "
     authors: "Seeun Kim, Simaek Oh, Hyeonuk Woo, <b>Jiho Sim</b>, Chaok Seok, Hahnbeom Park"
-    venue: "biorxiv. 2025."
+    venue: "J Cheminform. 2025."
     paper_pdf: "/assets/publications/2025_motifnet/paper.pdf"
     selected: y
 
