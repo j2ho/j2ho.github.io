@@ -13,7 +13,7 @@ papers:
     selected: y
 
   - title: "MitoAtlas: a Domain-Resolved Spatial Map of the Human Mitochondrial Proteome"
-    authors: "Jiwoong Kang, Sanghee Shin, Chulhwan Kwak, Song-Yi Lee, Minkyo Jung, Hanseul Lee, Myeong-Gyun Kang, Jiho Sim, Seung-Jae V. Lee, Ji Young Mun, Jong-Seo Kim, Hyun-Woo Rhee"
+    authors: "Jiwoong Kang, Sanghee Shin, Chulhwan Kwak, Song-Yi Lee, Minkyo Jung, Hanseul Lee, Myeong-Gyun Kang, <b>Jiho Sim</b>, Seung-Jae V. Lee, Ji Young Mun, Jong-Seo Kim, Hyun-Woo Rhee"
     venue: "biorxiv. 2026."
     paper_pdf: "/assets/publications/2026_mitoatlas/paper.pdf"
     selected: y
