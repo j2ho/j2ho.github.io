@@ -1,4 +1,10 @@
 projects:
+  - title: "CoScientist"
+    subtitle: "Multi-agent framework for autonomous scientific discovery — 1st Place, Bio-AI Co-Scientist Competition (2025)"
+    thumbnail: "assets/projects/2025_co-scientist/thumbnail.png"
+    url: "projects/2025_co-scientist.html"
+    selected: y
+
   - title: "MotifScreenK (MSK)"
     subtitle: "Deep learning–based virtual screening, API server (2025)"
     thumbnail: "assets/projects/2025_msk/thumbnail.png"
