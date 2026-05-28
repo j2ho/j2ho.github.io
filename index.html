@@ -6,7 +6,7 @@ title: Home
 <div class="docs-section" id="bio">
   <h4>Bio</h4>
   <p>
-  I believe that to understand biology, we have to understand the interactions between biomolecules. I develop tools for understanding and predicting such interactions. I'm also interested in expanding my research domain to other data types such as genomics. I also participated in AI Co-scientist competition, excited to see how AI can be used to accelerate scientific discovery and facilitate the actual bottlencks in drug discovery! 
+  I believe that to understand biology, we have to understand the interactions between biomolecules. I develop tools for understanding and predicting such interactions. I'm also interested in expanding my research domain to other data types such as genomics. Also interested in agentic systems and I am very excited to see how AI can be used to accelerate scientific discovery and facilitate the actual bottlencks in drug discovery! 
   </p>
 
   <p>
@@ -101,6 +101,29 @@ title: Home
       {% endfor %}
     </div>
   </div>
+</div>
+
+
+<!-- ========== PROJECTS ========== -->
+<div class="docs-section" id="projects">
+  <h4>Projects</h4>
+
+  {% assign selected_projects = site.data.projects.projects | where: "selected", "y" %}
+  {% for project in selected_projects %}
+    <div class="row project-container">
+      <div class="four columns">
+        <a href="{{ project.url | prepend: site.baseurl }}">
+          <div class="project-image-container">
+            <img class="u-max-full-width" src="{{ project.thumbnail | prepend: '/' | prepend: site.baseurl }}" alt="{{ project.title }}">
+          </div>
+        </a>
+      </div>
+      <div class="eight columns project-caption">
+        <a href="{{ project.url | prepend: site.baseurl }}"><b>{{ project.title }}</b></a>
+        <p>{{ project.subtitle }}</p>
+      </div>
+    </div>
+  {% endfor %}
 </div>
 
 
