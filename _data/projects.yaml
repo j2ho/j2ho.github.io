@@ -1,4 +1,10 @@
 projects:
+  - title: "EGAS"
+    subtitle: "Evidence-Grounded Tree-Based Hypothesis Generation for Scientific Discovery — Poster, ICML 2026 AI4Science (2026)"
+    thumbnail: "assets/projects/2026_egas/thumbnail.png"
+    url: "projects/2026_egas.html"
+    selected: y
+
   - title: "CoScientist"
     subtitle: "Multi-agent framework for autonomous scientific discovery — 1st Place, Bio-AI Co-Scientist Competition (2025)"
     thumbnail: "assets/projects/2025_co-scientist/thumbnail.png"
